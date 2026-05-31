@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/", "destination": "/index.html" }
+  ],
+  "crons": [
+    { "path": "/api/cron/check-filings", "schedule": "0 9 * * *" }
+  ]
+}
